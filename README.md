@@ -55,7 +55,7 @@
 
 | Версия | Файл | Размер | Дата |
 |--------|------|--------|------|
-| **1.0.0** | [Ramus-1.0.0.dmg]([../../releases/download/v1.0.0/Ramus-macOS.dmg](https://github.com/ituk06/Ramus_MacOS/releases/download/v1.0.0/Ramus-1.0.0.dmg)) | ~100 MB | 2026-09-04 |
+| **1.0.0** | [Ramus-1.0.0.dmg](https://github.com/ituk06/Ramus_MacOS/releases/download/v1.0.0/Ramus-1.0.0.dmg) | ~100 MB | 2026-09-04 |
 
 > 💡 **Совет:** Подпишитесь на уведомления о релизах (кнопка **Watch → Custom → Releases**), чтобы получать уведомления об обновлениях.
 
