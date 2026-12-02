@@ -149,7 +149,7 @@
 
 ## 🔍 Поисковые теги
 
-`ramus`, `ramus-macos`, `idef0`, `dfd`, `case-tool`, `business-process-modeling`, `бизнес-процессы`, `моделирование`, `диаграммы-потоков-данных`, `функциональное-моделирование`, `macos-dmg`, `apple-silicon`, `intel-mac`, `ramus-educational`, `business-analysis`, `systems-analysis`, `idl-format`, `process-decomposition`
+`ramus`, `ramus-macos`, `idef0`, `dfd`, `case-tool`, `business-process-modeling`, `бизнес-процессы`, `моделирование`, `диаграммы-потоков-данных`, `функциональное-моделирование`, `macos-dmg`, `apple-silicon`, `intel-mac`, `ramus-educational`, `business-analysis`, `systems-analysis`, `idl-format`, `process-decomposition`, `МИРЭА`
 
 ---
 
